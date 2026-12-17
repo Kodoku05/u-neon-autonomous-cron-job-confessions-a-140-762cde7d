@@ -1,6 +1,6 @@
 import os
 
-# Cron Job Confessions: one excuse, at most 140 characters.
+# Cron Job Confessions: one excuse, at most 140 characters (gate 1-140).
 # Candidates considered:
 # - punctual 43,200 times (chosen: minutes-vs-months math, punchline last)
 # - monthly at 43,200x speed (rejected: similar math, weaker character)
